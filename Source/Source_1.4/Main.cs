@@ -174,7 +174,7 @@ namespace AutomaticNightOwl
             base.ExposeData();
             if (Scribe.mode == LoadSaveMode.Saving)
             {
-                // When saving, populate the list
+                PawnsWithNightOwl.RemoveWhere(p => p == null || p.Discarded);
                 usedForExposingData = new List<Pawn>(PawnsWithNightOwl);
             }
 
